@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* ==========================
+   Global
+   ========================== */
+* {
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e6e6e6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #1D3557;
+}
+
+/* ==========================
+   Header atas
+   ========================== */
+.top-header {
+    background-color: #1D3557;
+    color: white;
+    padding: 7px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+    height: 80px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    margin-left: 15px;
+}
+
+.logo-text h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.logo-text p {
+    margin: 0;
+    font-size: 11px;
+    color: #FF7A00;
+}
+
+/* User icons (profil + logout) */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 20px;
+}
+
+.profile-icon,
+.logout-icon {
+    background-color: #ffffff;
+    color: #1D3557;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.profile-icon i,
+.logout-icon i {
+    font-size: 20px;
+    color: #1D3557;
+}
+
+.profile-icon:hover,
+.logout-icon:hover {
+    background-color: #f2f2f2;
+    transform: scale(1.1);
+}
+
+/* ==========================
+   Sidebar kiri
+   ========================== */
+.sidebar {
+    width: 220px;
+    background-color: #1D3557;
+    color: white;
+    position: fixed;
+    top: 80px; /* sejajar header */
+    left: 0;
+    bottom: 60px; /* ketemu footer */
+    height: auto;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+}
+
+/* Menu Sidebar */
+.menu {
+    list-style: none;
+    width: 100%;
+}
+
+.menu li a {
+    display: block;
+    padding: 12px 0;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #ffffffbe;
+    color: #ffffff;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.menu li a:hover,
+.menu li a.active {
+    background-color: #15304f;
+}
+
+/* ==========================
+   Konten utama
+   ========================== */
+.content {
+    margin-left: 220px;
+    margin-top: 80px; /* di bawah header */
+    padding: 35px;
+    flex: 1;
+    background-color: #e6e6e6;
+    padding-bottom: 100px; /* supaya footer tidak menutupi konten */
+}
+
+/* Judul halaman */
+.content h2 {
+    color: #1D3557;
+    font-size: 22px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    margin-top: -10px !important; /* naik ke atas rapat ke garis */
+}
+
+/* ==========================
+   Form tambah kategori
+   ========================== */
+form.form-kategori {
+    background-color: #f5f5f5;
+    padding: 25px 30px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+}
+
+form.form-kategori input[type="text"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form.form-kategori input[type="text"]:focus {
+    border-color: #1D3557;
+    box-shadow: 0 0 5px rgba(29, 53, 87, 0.4);
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 14px;
+    color: #333;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    accent-color: #1D3557;
+    width: 18px;
+    height: 18px;
+}
+
+button {
+    width: 130px;
+    background-color: #FF7A00;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    align-self: flex-start;
+}
+
+button:hover {
+    background-color: #FF9500;
+}
+
+/* ==========================
+   Tabel kategori
+   ========================== */
+.content h3 {
+    color: #1D3557;
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 25px;
+    margin-top: -10px !important; /* naik rapat ke atas */
+}
+
+/* Wrapper untuk scroll */
+.table-wrapper {
+    max-height: 400px; /* batas tinggi tabel */
+    overflow-y: auto;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+thead th {
+    position: sticky;
+    top: 0;
+    background-color: #1D3557;
+    color: white;
+    z-index: 1;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f2f2f2;
+}
+
+/* ==========================
+   Footer
+   ========================== */
+.footer {
+    background-color: #1D3557;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 60px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 12px;
+}

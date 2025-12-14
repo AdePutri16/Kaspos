@@ -1,0 +1,153 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Content utama */
+.content {
+    flex: 1;
+    padding: 50px;
+    background-color: #EDEDED;
+    overflow-y: auto;
+}
+
+/* Dashboard card / greeting */
+.dashboard-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.dashboard-card h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    color: #0B2447;
+}
+
+.dashboard-card p {
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Chart section */
+.chart-section {
+    margin-top: 25px;
+    text-align: center;
+    background: #EAECEF;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.chart-section canvas {
+    max-width: 300px;
+    max-height: 300px;
+    margin: auto;
+    display: block;
+}
+
+/* Dropdown Filter */
+.dropdown-filter {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dropdown-filter label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #2c3e59;
+}
+
+.dropdown-filter select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #999;
+    background-color: #fff;
+    font-size: 14px;
+}
+
+/* Table pemasukan/pengeluaran container */
+.table-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Box per KCP */
+.table-box {
+    flex: 1;
+    min-width: 300px;
+    max-height: 500px;
+    overflow-y: auto;
+    background-color: #F9F9F9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Judul box */
+.table-box h3 {
+    margin-bottom: 15px;
+    color: #37475A;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+/* Grid untuk Pemasukan & Pengeluaran berdampingan */
+.kcp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 kolom: kiri = Pemasukan, kanan = Pengeluaran */
+    gap: 15px;
+}
+
+/* Card tiap KCP */
+.kcp-data {
+    background: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Judul KCP */
+.kcp-data strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #0B2447;
+}
+
+/* List kategori */
+.kcp-data ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.kcp-data li {
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+    padding-left: 5px;
+    color: #333;
+    border-left: 2px solid #FF7A00;
+}
+
+/* Scrollbar */
+.table-box::-webkit-scrollbar {
+    width: 6px;
+}
+
+.table-box::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 3px;
+}
+
+.table-box::-webkit-scrollbar-track {
+    background: transparent;
+}

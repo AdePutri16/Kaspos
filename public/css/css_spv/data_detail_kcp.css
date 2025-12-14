@@ -1,0 +1,177 @@
+/* ==============================
+   DataDetailKcp.css — Final Rapi & Sejajar
+   ============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔹 Container Utama */
+.detail-container {
+  margin: 40px auto;
+  max-width: 1000px;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* 🔹 Header (Back + Judul Sejajar Tengah Vertikal) */
+.header-detail {
+  display: flex;
+  align-items: center;       /* sejajarkan tombol dan teks secara vertikal */
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.header-detail .back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  font-size: 22px;
+  text-decoration: none;
+  color: #1D3557;
+  background-color: #f0f4fa;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.header-detail .back-btn:hover {
+  background-color: #457B9D;
+  color: #fff;
+}
+
+.header-detail h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1D3557;
+  margin: 0;
+}
+
+/* 🔹 Form Filter Tanggal */
+.filter-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.filter-form label {
+  font-weight: 500;
+  color: #1D3557;
+}
+
+.filter-form input[type="date"] {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.filter-form .btn-tampilkan {
+  background-color: #FF7A00;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.filter-form .btn-tampilkan:hover {
+  background-color: #e46b00;
+}
+
+/* 🔹 Info Tanggal */
+.tanggal-info {
+  margin-top: 5px;
+  margin-bottom: 15px;
+  color: #1D3557;
+  font-weight: 600;
+  font-size: 15px;
+  text-align: left;
+}
+
+/* 🔹 Tabel Detail */
+.table-detail {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 1px solid #ddd;
+}
+
+.table-detail th,
+.table-detail td {
+  padding: 12px 15px;
+  text-align: center;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.table-detail th {
+  background-color: #1D3557;
+  color: white;
+  font-weight: 600;
+}
+
+.table-detail tr:hover {
+  background-color: #f8f8f8;
+}
+
+/* 🔹 Baris Total */
+.table-detail tfoot th {
+  background-color: #ffffff;
+  color: #1D3557;
+  font-weight: 700;
+  font-size: 15px;
+  border-top: 2px solid #1D3557;
+}
+
+/* 🔹 Pesan Jika Tidak Ada Data */
+.no-data {
+  text-align: center;
+  padding: 25px 0;
+  color: #666;
+  font-style: italic;
+}
+
+/* 🔹 Responsif */
+@media (max-width: 768px) {
+  .detail-container {
+    padding: 20px;
+  }
+
+  .header-detail h2 {
+    font-size: 18px;
+  }
+
+  .filter-form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-form input[type="date"],
+  .filter-form .btn-tampilkan {
+    width: 100%;
+  }
+
+  .table-detail th,
+  .table-detail td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,150 @@
+/* ===== Container Utama ===== */
+.transfer-container {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 30px; /* 🔹 Tambahkan jarak dari header */
+}
+
+/* ===== Judul ===== */
+.transfer-container h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f365c;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Header ===== */
+.transfer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* ===== Tombol ===== */
+.btn-input {
+  background-color: #1f365c;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(31, 54, 92, 0.3);
+}
+
+.btn-input:hover {
+  background-color: #274b82;
+  transform: translateY(-2px);
+}
+
+/* ===== Tabel ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* ===== Header Tabel ===== */
+th {
+  background-color: #1f365c;
+  color: #fff;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  text-align: center; 
+}
+
+/* ===== Isi Tabel ===== */
+td {
+  color: #333;
+}
+
+tr:nth-child(even) {
+  background-color: #f9fafc;
+}
+
+tr:hover {
+  background-color: #eef3fb;
+  transition: 0.3s;
+}
+
+/* ===== Lebar Kolom ===== */
+td:nth-child(1) {
+  width: 5%;
+  text-align: center;
+}
+
+td:nth-child(2) {
+  width: 45%;
+}
+
+td:nth-child(3) {
+  width: 30%;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ===== STATUS WARNA ===== */
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+/* Warna untuk setiap status */
+.status.pending {
+  background-color: #dcdcdc;
+  color: #555;
+}
+
+.status.ditolak {
+  background-color: #fbeaea;
+  color: #d93025;
+}
+
+.status.disetujui {
+  background-color: #e7f7e9;
+  color: #2e7d32;
+}
+/* ===== Lebar Kolom Diperbarui ===== */
+td:nth-child(1) {
+  width: 5%;
+  text-align: center;
+}
+
+td:nth-child(2) {
+  width: 20%;
+  text-align: center;
+}
+
+td:nth-child(3) {
+  width: 40%;
+}
+
+td:nth-child(4) {
+  width: 25%;
+  font-weight: 500;
+  text-align: center;
+}

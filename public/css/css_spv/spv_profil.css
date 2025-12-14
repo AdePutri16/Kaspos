@@ -1,0 +1,120 @@
+body { 
+  background-color: #f4f4f4; 
+  font-family: 'Poppins', sans-serif; 
+  margin: 0;
+  padding: 0;
+}
+.profil-page { 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh;
+  padding: 40px 20px; 
+}
+.profil-card {
+  background: #fff;
+  width: 100%;
+  max-width: 480px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  text-align: center;
+  transition: 0.3s;
+}
+.profil-card h3 { 
+  font-size: 24px; 
+  font-weight: 700; 
+  color: #1D3557; 
+  margin-bottom: 30px; 
+}
+.input-group { 
+  position: relative; 
+  margin-bottom: 40px; /* ruang untuk alert */
+}
+.input-group input {
+  width: 100%; 
+  padding: 12px 45px 12px 40px;
+  border-radius: 12px;
+  border: 1px solid #ccc; 
+  font-size: 15px; 
+  outline: none;
+  transition: 0.3s;
+}
+.input-group input:focus {
+  border-color: #ff7b00;
+  box-shadow: 0 0 8px rgba(255,123,0,0.2);
+}
+.input-group .fa-lock, 
+.input-group .fa-user, 
+.input-group .fa-id-card, 
+.input-group .fa-building {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 16px;
+}
+.eye-container {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #888;
+  font-size: 16px;
+  transition: 0.2s;
+}
+.eye-container:hover { color: #ff7b00; }
+
+.btn-simpan {
+  width: 100%; 
+  padding: 14px; 
+  background: #ff7b00; 
+  color: #fff;
+  border: none; 
+  border-radius: 12px; 
+  font-weight: 600; 
+  font-size: 16px; 
+  cursor: pointer; 
+  margin-top: 10px;
+  transition: 0.3s;
+}
+.btn-simpan:hover { background: #e46f00; }
+
+/* Alert password: posisi absolute supaya tidak geser input */
+.password-alert {
+  position: absolute;
+  bottom: -25px;
+  left: 0;
+  right: 0;
+  display: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: left;
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+/* Toast */
+.toast {
+  position: fixed; 
+  bottom: 30px; 
+  right: 30px;
+  background: #4BB543; 
+  color: #fff; 
+  padding: 15px 22px;
+  border-radius: 12px; 
+  box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+  display: none; 
+  z-index: 9999; 
+  font-size: 14px;
+}
+
+/* Responsive */
+@media(max-width: 500px){
+  .profil-card { padding: 25px; }
+  .input-group input { font-size: 14px; padding-left: 35px; padding-right: 40px; }
+}

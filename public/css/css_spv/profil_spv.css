@@ -1,0 +1,122 @@
+/* BODY & FONT */
+body {
+  background-color: #f4f4f4;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* PROFIL PAGE */
+.profil-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 0;
+}
+
+/* PROFIL CARD */
+.profil-card {
+  background: #fff;
+  width: 600px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.profil-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1D3557;
+}
+
+/* INPUT GROUP */
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f2f2f2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 5px;
+}
+
+.input-group i {
+  color: #555;
+  font-size: 15px;
+  margin-right: 10px;
+}
+
+.input-group input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: #333;
+  padding-right: 30px;
+}
+
+/* TOGGLE PASSWORD */
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #888;
+  font-size: 14px;
+  z-index: 2;
+}
+
+/* PASSWORD ALERT */
+#passwordAlert {
+  font-size: 0.85em;
+  text-align: left;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  display: none;
+}
+
+/* BUTTON SIMPAN */
+.btn-simpan {
+  width: 100%;
+  background: #ff7b00;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+
+.btn-simpan:hover {
+  background: #e46f00;
+}
+
+/* TOAST ALERT */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #4BB543;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 9999;
+  display: none;
+  font-size: 14px;
+}
+
+/* ERROR ALERT */
+.alert {
+  padding: 10px;
+  background-color: #ff4d4f;
+  color: #fff;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}

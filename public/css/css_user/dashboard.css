@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.dashboard-container {
+  background: #F3F5F9;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.welcome-section h6 {
+    font-weight: 600;
+    color: #1D3557;
+    margin-bottom: 5px;
+    font-size: 20px; /* ukuran diperbesar */
+}
+
+.welcome-section .highlight {
+  color: #FF7A00;
+}
+
+.welcome-section p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.chart-section {
+  margin-top: 25px;
+  text-align: center;
+  background: #EAECEF;
+  padding: 20px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.chart-section canvas {
+  max-width: 250px; /* ukuran chart sangat kecil */
+  max-height: 250px;
+  margin: auto;
+  display: block;
+}
+
+.date-box {
+  margin-top: 15px;
+}
+
+.date-box input {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Poppins', sans-serif;
+}
+
+.summary-box {
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  display: inline-block;
+  text-align: left;
+  width: 250px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 14px;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-item span:first-child {
+  font-weight: 600;
+  color: #1D3557;
+}
+
+.summary-item span:last-child {
+  font-weight: 600;
+  color: #0B2447;
+}

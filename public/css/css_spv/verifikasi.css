@@ -1,0 +1,110 @@
+/* === RESET & FONT === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* === KONTEN === */
+.content {
+    flex: 1;
+    background-color: #dddd;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* === CARD VERIFIKASI === */
+.card-verifikasi {
+    background-color: #e8e8e8;
+    padding: 20px 25px;
+    border-radius: 6px;
+    width: 75%;
+}
+
+.card-verifikasi h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #2c3e59;
+    text-align: center;
+}
+
+/* === TABEL === */
+.table-verifikasi {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+.table-verifikasi th {
+    background-color: #d6d6d6;
+    color: #2c3e59;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Body */
+.table-verifikasi td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    font-size: 14px;
+    text-align: center; /* 🔥 Semua kolom ditengah */
+}
+
+/* === STATUS BADGE === */
+.badge-pending,
+.badge-approve,
+.badge-reject,
+.badge-unknown {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.badge-pending { background: #ffcc00; color: #000; }
+.badge-approve { background: #1f80e0; color: #fff; }
+.badge-reject  { background: #f88b2b; color: #fff; }
+.badge-unknown { background: #bdbdbd; color: #222; }
+
+/* === TOMBOL SETUJU / TOLAK === */
+.btn-setuju,
+.btn-tolak {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 2px;
+    display: inline-block;
+}
+
+.btn-setuju {
+    background-color: #1f80e0;
+}
+
+.btn-tolak {
+    background-color: #f88b2b;
+}
+
+.btn-setuju:hover {
+    background-color: #156cc3;
+}
+
+.btn-tolak:hover {
+    background-color: #e67a1f;
+}
+
+/* Container tombol biar sejajar */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}

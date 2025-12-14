@@ -1,0 +1,127 @@
+.form-container {
+    background-color: #d9d9d9;
+    border-radius: 10px;
+    min-height: 400px; /* kotak minimal 400px, tapi bisa lebih tinggi jika isinya banyak */
+    padding: 30px 40px;
+    width: 90%;
+    margin: auto;
+    color: #1c3556;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.form-container h2 {
+    text-align: left;
+    color: #1c3556;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    width: 35%;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 60%;
+    padding: 6px 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+}
+
+.inline-input {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.divider {
+    border-bottom: 2px solid #1c3556;
+    margin: 20px 0;
+}
+
+.fisik-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.fisik-row label {
+    width: 100px;
+}
+
+.total-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.pecahan-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px 20px;
+    margin: 10px 0;
+}
+
+.pecahan-grid div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e6e6e6;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.pecahan-grid input {
+    width: 90px;
+    padding: 4px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    text-align: right;
+}
+
+.selisih-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.selisih-row div {
+    width: 48%;
+}
+
+.keterangan-selisih input {
+    width: 100%; /* biar kotaknya lebar penuh */
+}
+
+.keterangan-selisih input {
+    margin-top: 30px;  /* atur jarak antara label dan input */
+    width: 100%;      /* biar kotaknya lebar penuh */
+}
+
+.btn-simpan {
+    background-color: #f5821f;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 25px;
+    float: right;
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-simpan:hover {
+    background-color: #d36f1b;
+}

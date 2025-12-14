@@ -1,0 +1,99 @@
+/* ==============================
+   DataPerKcp.css — Styling Halaman Data Detail KCP
+   ============================== */
+
+/* Kontainer utama halaman */
+.detail-container {
+  margin-top: 60px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px 0; /* padding atas bawah saja */
+  max-width: 1200px;
+  background-color: transparent; /* container transparan */
+}
+
+/* 🔹 Header Detail */
+.header-detail {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header-detail .back-btn {
+  text-decoration: none;
+  font-size: 24px;
+  color: #1D3557;
+  margin-right: 15px;
+  transition: color 0.2s;
+}
+
+.header-detail .back-btn:hover {
+  color: #FF7A00;
+}
+
+.header-detail h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1D3557;
+  margin: 0;
+}
+
+/* 🔹 Search Bar */
+.search-bar {
+  margin-bottom: 15px;
+  text-align: right;
+}
+
+.search-bar input {
+  padding: 10px 15px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* 🔹 Tabel Detail */
+.table-detail {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white; /* tabel tetap putih */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 1px solid #ddd;
+}
+
+.table-detail th,
+.table-detail td {
+  padding: 12px 15px;
+  text-align: center; /* tulisan rata tengah */
+  border: 1px solid #ddd; /* garis antar sel */
+}
+
+.table-detail th {
+  background-color: #1D3557;
+  color: white;
+  font-weight: 600;
+}
+
+.table-detail tr:hover {
+  background-color: #f3f3f3;
+}
+
+/* 🔹 Tombol Cetak */
+.btn-cetak {
+  margin-top: 20px;
+  background-color: #FF7A00;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cetak:hover {
+  background-color: #e46b00;
+}

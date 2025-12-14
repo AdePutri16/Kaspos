@@ -1,0 +1,154 @@
+/* ==============================
+   CONTAINER & HEADER
+   ============================== */
+.pk-container {
+    max-width: 2000px;
+    margin: 20px auto;
+    padding: 22px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.pk-header h1 {
+    margin: 0 0 6px 0;
+    font-size: 22px;
+    color: #1D3557;
+}
+
+.muted {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* ==============================
+   TABEL
+   ============================== */
+.pk-table-wrap {
+    margin-top: 16px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 14px;
+    box-shadow: 0 8px 22px rgba(16,24,40,0.06);
+    overflow-x: auto;
+}
+
+.pk-table {
+    width: 200%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+/* HEADER */
+.pk-table thead th {
+    text-align: left;
+    padding: 12px 10px;
+    font-weight: 600;
+    background-color: #1D3557;
+    color: #fff;
+    border: 1px solid #0f243c;
+}
+
+/* BODY */
+.pk-table tbody td {
+    padding: 10px 8px;
+    border: 1px solid #d1d5db;
+    vertical-align: middle;
+}
+
+.pk-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* TOMBOL */
+.actions .btn {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    color: #fff;
+    background-color: #1D3557;
+    border: none;
+    margin-right: 4px;
+}
+
+.actions .btn.ghost {
+    background-color: transparent;
+    color: #1D3557;
+    border: 1px solid #1D3557;
+}
+
+.empty {
+    text-align: center;
+    padding: 28px 0;
+    color: #6b7280;
+}
+
+/* ==============================
+   FOOTER & SUMMARY
+   ============================== */
+.pk-footer {
+    margin-top: 16px;
+}
+
+.pk-footer .summary {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    color: #1D3557;
+    font-weight: 600;
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+@media (max-width: 720px) {
+    .pk-table thead {
+        display: none;
+    }
+    .pk-table tbody td {
+        display: block;
+        width: 100%;
+    }
+    .pk-table tbody tr {
+        margin-bottom: 12px;
+        display: block;
+        border: 1px solid #f1f5f9;
+        border-radius: 8px;
+        padding: 10px;
+    }
+}
+
+/* ==============================
+   BAGIAN PECAHAN — LEBIH RAPI
+   ============================== */
+.pecahan-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dua kolom: label & value */
+    gap: 4px 12px; /* jarak antar baris & kolom */
+    font-size: 12px;
+    padding: 6px 0;
+}
+
+.pecahan-list small {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 6px;
+    background-color: #f1f5f9;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+    color: #1e293b;
+}
+
+.pecahan-list small span {
+    font-weight: 600;
+}
+
+/* ==============================
+   OPTIONAL: TABEL PECAHAN MINI
+   ============================== */
+@media (max-width: 480px) {
+    .pecahan-list {
+        grid-template-columns: 1fr; /* Kolom tunggal di layar kecil */
+    }
+}

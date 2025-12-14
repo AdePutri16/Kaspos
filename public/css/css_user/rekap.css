@@ -1,0 +1,143 @@
+/* ====== REKAP CONTAINER ====== */
+.rekap-container {
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: 20px auto 0 auto;
+    background-color: #f9f9f9;
+}
+
+/* ====== SWITCH BUTTONS (atas) ====== */
+/* ====== SWITCH BUTTONS (atas) ====== */
+.switch-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.switch-buttons button {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: #FF7A00; /* WARNA ORANGE */
+    color: #fff;
+    transition: 0.3s;
+}
+
+.switch-buttons button:hover {
+    opacity: 0.85;
+}
+
+.switch-buttons button.active {
+    background-color: #FF7A00; /* tetap orange saat aktif */
+    color: #fff;
+}
+
+
+/* ====== FILTER SECTION BUTTON ====== */
+.filter-section button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: #FF7A00; /* Warna orange */
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.filter-section button:hover {
+    opacity: 0.85;
+}
+
+/* ====== HEADER REKAP ====== */
+.rekap-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.rekap-header h3 {
+    margin-right: 10px;
+    color: #0a2940;
+    font-size: 20px;
+}
+
+.rekap-header label {
+    font-weight: 500;
+}
+
+.rekap-header select {
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* ====== TABEL DATA ====== */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.data-table th {
+    background-color: #0a2940;
+    color: #fff;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.data-table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+/* ====== TOMBOL CETAK ====== */
+.btn-cetak {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: #ff8000;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-cetak:hover {
+    opacity: 0.85;
+}
+
+/* ====== RESPONSIVE ====== */
+@media screen and (max-width: 768px) {
+    .rekap-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .switch-buttons {
+        flex-wrap: wrap;
+    }
+
+    .filter-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .filter-section input[type="date"], 
+    .filter-section select, 
+    .filter-section button {
+        width: 100%;
+    }
+}
+
+.hidden { display: none; }

@@ -1,0 +1,191 @@
+/* ================================
+   CONTAINER UTAMA AMPRA
+================================= */
+.content-box {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Judul */
+.content-box h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+/* Alert sukses */
+.alert-success {
+    background: #e8f8ef;
+    color: #1c7c43;
+    padding: 14px 18px;
+    border-left: 5px solid #28a745;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 3px 8px rgba(40, 167, 69, 0.15);
+    animation: fadeIn 0.45s ease-out;
+}
+
+.alert-success::before {
+    content: "✔";
+    font-weight: bold;
+    color: #28a745;
+    font-size: 18px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================
+   FORM & INPUT
+================================= */
+.content-box form div {
+    margin-bottom: 15px;
+}
+
+.content-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #333;
+}
+
+.content-box input[type="date"],
+.content-box input[type="number"],
+.content-box input[type="text"] {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.content-box input:focus {
+    border-color: #FF7A00;
+    box-shadow: 0 0 5px rgba(255, 122, 0, 0.3);
+    outline: none;
+}
+
+/* ================================
+   TABEL ITEM
+================================= */
+.content-box table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.content-box table th,
+.content-box table td {
+    padding: 12px 10px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.content-box table th {
+    background-color: #0B2447;
+    color: #fff;
+    font-weight: 600;
+}
+
+.content-box table td input.subtotal {
+    background: #f4f4f4;
+    border: none;
+    font-weight: 500;
+    color: #0B2447;
+    text-align: right;
+}
+
+.content-box table tfoot td {
+    font-weight: 600;
+    font-size: 15px;
+    background: #f9f9f9;
+}
+
+/* ================================
+   TOMBOL SIMPAN
+================================= */
+.content-box button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #FF7A00;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.content-box button:hover {
+    background-color: #e96c00;
+    transform: translateY(-2px);
+}
+
+/* ================================
+   RESPONSIVE
+================================= */
+@media screen and (max-width: 700px) {
+    .content-box table,
+    .content-box table tr,
+    .content-box table td,
+    .content-box table th {
+        display: block;
+        width: 100%;
+    }
+
+    .content-box table tr {
+        margin-bottom: 15px;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 10px;
+    }
+
+    .content-box table td,
+    .content-box table th {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    .content-box table td::before,
+    .content-box table th::before {
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        white-space: nowrap;
+        font-weight: bold;
+        text-align: left;
+        top: 12px;
+        color: #555;
+    }
+
+    .content-box table th:nth-child(1)::before { content: "Nama Item"; }
+    .content-box table th:nth-child(2)::before { content: "Jumlah"; }
+    .content-box table th:nth-child(3)::before { content: "Subtotal"; }
+
+    .content-box table td::before {
+        content: attr(data-label);
+    }
+}

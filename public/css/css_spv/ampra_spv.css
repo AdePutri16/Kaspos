@@ -1,0 +1,65 @@
+.ampra-spv-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🔹 Header judul & tombol kembali sejajar */
+.header-section {
+  margin-top: 50px;      /* 🔸 Turunkan sedikit dari atas */
+  margin-bottom: 40px;
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* jarak antara ikon dan teks */
+  color: #1D3557;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.btn-back {
+  color: #1D3557;
+  font-size: 22px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  color: #457B9D;
+  transform: scale(1.1);
+}
+
+/* 🔹 Tabel */
+.ampra-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.ampra-table th {
+  background-color: #1D3557;
+  color: white;
+  padding: 10px;
+}
+
+.ampra-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.total-label {
+  font-weight: bold;
+  text-align: right;
+}
+
+.total-value {
+  font-weight: bold;
+  color: #1D3557;
+}

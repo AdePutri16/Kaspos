@@ -1,0 +1,201 @@
+/* ================================
+   WRAPPER / CONTAINER UTAMA
+================================ */
+.ampra-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+  width: 98%;
+  max-width: 1600px;
+  margin: 20px auto;
+}
+
+/* JUDUL HALAMAN */
+.judul-halaman {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1D3557;
+  margin-bottom: 20px;
+}
+
+/* ================================
+   FILTER
+================================ */
+.filter-container {
+  margin-bottom: 25px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-label {
+  font-weight: bold;
+  color: #1D3557;
+}
+
+.filter-input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #bfbfbf;
+}
+
+/* ================================
+   TABLE
+================================ */
+.table-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.tabel-ampra {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1300px;
+}
+
+.tabel-ampra thead {
+  background: #1D3557;
+  color: white;
+}
+
+.tabel-ampra th,
+.tabel-ampra td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.tabel-ampra tbody tr:hover {
+  background: #f4f4f4;
+}
+
+/* TOMBOL */
+.btn-aksi {
+  background: #457B9D;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-aksi:hover {
+  background: #1D3557;
+}
+
+/* ================================
+   MODAL
+================================ */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 380px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+  animation: fadeIn .2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: .5; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.modal-content h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #1D3557;
+}
+
+.modal-content label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-simpan {
+  background: #1D3557;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  width: 48%;
+}
+
+.btn-simpan:hover {
+  background: #457B9D;
+}
+
+.btn-batal {
+  background: #aaa;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  width: 48%;
+}
+
+.btn-batal:hover {
+  background: #888;
+}
+
+/* ================================
+  FORM EDIT
+================================ */
+.form-edit {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+}
+
+.form-edit label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.form-edit input,
+.form-edit select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-edit button {
+  background: #1D3557;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.form-edit button:hover {
+  background: #457B9D;
+}

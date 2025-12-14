@@ -1,0 +1,187 @@
+/* 🔹 Atur font default untuk semua elemen */
+* {
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #1D3557;
+}
+
+/* 🔹 Header atas */
+.top-header {
+  background-color: #1D3557;
+  color: white;
+  padding: 7px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+  height: 80px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  margin-left: 15px;
+}
+
+.logo-text h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.logo-text p {
+  margin: 0;
+  font-size: 11px;
+  color: #FF7A00;
+}
+
+/* 🔹 USER ICONS (Profil + Logout) */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-right: 20px;
+}
+
+.profile-icon,
+.logout-icon {
+  background-color: #ffffff;
+  color: #1D3557;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.profile-icon i,
+.logout-icon i {
+  font-size: 20px;
+  color: #1D3557;
+}
+
+.profile-icon:hover,
+.logout-icon:hover {
+  background-color: #f2f2f2;
+  transform: scale(1.1);
+}
+
+/* 🔹 Sidebar kiri */
+.sidebar {
+    width: 220px;
+    background-color: #1D3557;
+    color: white;
+    position: fixed;
+    top: 80px; /* sejajar header */
+    left: 0;
+    bottom: 60px; /* ketemu footer */
+    height: auto; /* tinggi otomatis sesuai konten */
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+    overflow-y: auto;
+}
+
+/* 🔹 Menu Sidebar */
+.menu {
+  list-style: none;
+  width: 100%;
+}
+
+.menu li a {
+  display: block;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid #ffffffbe;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.menu li a:hover,
+.menu li a.active {
+  background-color: #15304f;
+}
+
+/* 🔹 Konten utama */
+.content {
+  margin-left: 220px;
+  margin-top: 80px;
+  padding: 35px;
+  flex: 1;
+  background-color: #e6e6e6;
+  padding-bottom: 80px;
+}
+
+.content h2 {
+  color: #1D3557;
+  font-size: 22px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  /* FIX AGAR DASHBOARD TIDAK TURUN */
+  margin-top: -10px !important;
+}
+
+/* 🔹 Footer */
+.footer {
+  background-color: #1D3557;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  height: 60px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 12px;
+}
+
+/* 🔹 Scrollbar sidebar (opsional) */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background-color: transparent;
+}
